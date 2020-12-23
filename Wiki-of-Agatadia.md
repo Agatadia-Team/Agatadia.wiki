@@ -1,5 +1,6 @@
-Welcome to the Agatadia wiki!
+Welcome to Wiki of Agatadia.
 
+※にほんごで かいても よい。
 
 
 # Frontend
