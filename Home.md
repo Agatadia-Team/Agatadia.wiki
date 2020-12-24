@@ -5,3 +5,5 @@ Welcome to the Agatadia wiki!
 ## contents
 
 [Frontend](https://github.com/Agatadia-Team/Agatadia/wiki/Frontend)
+
+[Extentions](https://github.com/Agatadia-Team/Agatadia/wiki/Extentions)
