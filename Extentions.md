@@ -13,7 +13,10 @@ There is more information in [Frontend](https://github.com/Agatadia-Team/Agatadi
 ## SendGrid
 SendGrid extention allow mediawiki-system to send email such like registration email. The extentions use SMTP server that hosts SendGrid inc.
 
-# Marketing
+# Analytics
+
+## GTag
+[GTag](https://www.mediawiki.org/wiki/Extension:GTag) extention let us insert Gtag on MediaWiki. GTag is a new version of Google Analytics's tracking code.
 
 ## Google Analytics Integration
 Google Analytics extention activate Google Analytics's tracking code in Agatadia.
