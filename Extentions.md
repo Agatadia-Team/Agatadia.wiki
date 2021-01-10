@@ -18,5 +18,7 @@ SendGrid extention allow mediawiki-system to send email such like registration e
 ## GTag
 [GTag](https://www.mediawiki.org/wiki/Extension:GTag) extention let us insert Gtag on MediaWiki. GTag is a new version of Google Analytics's tracking code.
 
+https://www.mediawiki.org/wiki/Extension:HeadScript
+
 ## Google Analytics Integration
 Google Analytics extention activate Google Analytics's tracking code in Agatadia.
