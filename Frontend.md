@@ -7,7 +7,7 @@ Welcome to Wiki of Agatadia.
 
 ## Mobile View
 
-Agatadia use these extentions, because default version of mediawiki does't provide mobile view.
+Agatadia require these extentions, because default version of mediawiki does't provide mobile view.
 Editing extentions require login to VPS that hosts Agatadia web site.
 
 - MobileFrontend
